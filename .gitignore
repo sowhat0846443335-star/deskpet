@@ -1,0 +1,6 @@
+# build output
+firmware/desk-pet/build/
+app/dist/
+app/release/
+app/firmware/desk-pet.bin
+.DS_Store
